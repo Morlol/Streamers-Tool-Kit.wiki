@@ -10,5 +10,4 @@
 > Output : Displays to you what the random item is.
 > List Item : A Scroolable list with all the items in the current list.
 
-
-![](https://cdn.discordapp.com/attachments/814833346411757578/1008682091900313660/Random_List.png)
+![grafik](https://user-images.githubusercontent.com/74097270/184633479-f49c9ae5-ed0c-47c1-ab1a-374b5996e894.png)
