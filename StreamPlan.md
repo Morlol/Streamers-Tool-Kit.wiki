@@ -10,5 +10,5 @@
 > Open Stream Plan : Opens the Stream Plan window.
 > Save Streamplan : Saves the current Streamplan to a .SPF (Stream Plan File) (JSON-Format).
 > Load Streamplan : Loads a .SPF File into the program.
-![](https://cdn.discordapp.com/attachments/814833346411757578/1008704655745884180/unknown.png)
-![](https://cdn.discordapp.com/attachments/814833346411757578/1008705022206414858/unknown.png)
+![grafik](https://user-images.githubusercontent.com/74097270/184633616-18dead65-1f48-42aa-8fe7-066d24855290.png)
+![grafik](https://user-images.githubusercontent.com/74097270/184633640-ced64107-ebf5-4ac5-987a-e68fc2048c71.png)
